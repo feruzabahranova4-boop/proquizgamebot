@@ -591,4 +591,11 @@ app.add_handler(CommandHandler("start", start))
 app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, javob))
 
 print("Pro Quiz Game ishga tushdi!")
-app.run_polling()
+print("Pro Quiz Game ishga tushdi!")
+
+app.run_webhook(
+    listen="0.0.0.0",
+    port=int(os.environ.get("PORT", 10000)),
+    url_path=TOKEN,
+    webhook_url=os.environ["RENDER_EXTERNAL_URL"] + "/" + TOKEN
+)
