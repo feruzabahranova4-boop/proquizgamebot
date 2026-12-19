@@ -9,9 +9,8 @@ from telegram.ext import (
     ContextTypes,
     filters
 )
-
 TOKEN = os.environ.get("TOKEN")
-    TOKEN = file.read().strip()
+    
 
 
 FUTBOL_SAVOLLARI = [
