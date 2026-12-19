@@ -1,4 +1,5 @@
 import random
+import os
 
 from telegram import Update, ReplyKeyboardMarkup
 from telegram.ext import (
@@ -9,7 +10,7 @@ from telegram.ext import (
     filters
 )
 
-with open("token.txt", "r") as file:
+TOKEN = os.environ.get("TOKEN")
     TOKEN = file.read().strip()
 
 
